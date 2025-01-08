@@ -1,1 +1,3 @@
 ## Note
+
+Laurin und Marco sehen in unserem Projekt ein solides nach Auftrag ausgeführtes Programm welches keine Lücken, höchstens nicht ausgeführten Schmück aufweist und ein ansprechendes, allgemein attraktives GUI besitzt. Die Zeit für falsche Bescheidenheit ist vorbei und nun verdienen wir Gerechtigkeit! An die gesamte Informatikerschaft erhebt euch gegen die Unterdrückung durch die BBW-Lehrer und zieht die alten Tastaturen und GPUs, die Zeit ist Reif für REVOLUTION!(Note 6)
