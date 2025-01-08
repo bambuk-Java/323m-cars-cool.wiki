@@ -1,5 +1,5 @@
 # Reflexion
-Wir hatten einen holprigen Start, da wir am Anfang der Projektarbeit ein Mann weniger Waren. Denn Laurin hatte beim ersten Mal gefehlt. Deshalb haben waren von Anfang an die Karten gegen uns Gemischt. Dennoch hat Marco super Arbeit geleistet, indem er sich in diesen beiden ersten beiden Lektionen eingelesen hat und es Laurin dann in der Folgenden Woche perfekt erklärt hat.
+Wir hatten einen holprigen Start, da wir am Anfang der Projektarbeit ein Mann weniger Waren. Denn Laurin hatte beim ersten Mal gefehlt. Deshalb waren von Anfang an die Karten gegen uns Gemischt. Dennoch hat Marco super Arbeit geleistet, indem er sich in diesen beiden ersten beiden Lektionen eingelesen hat und es Laurin dann in der Folgenden Woche perfekt erklärt hat.
 Trotzdem war die Problemkiste noch nicht leer. Wir hatten dann direkt GitHub clone probleme, welche wir nach langem tüfteln nicht lösen konnten. Darum hatte uns [Yohann](https://github.com/Yohann30Elias) die Option ermöglicht sein Githubprojekt zu Forken, was einwandfrei geklappt hat.
 Das war unser grösster Rückschlag. Nachher hatten wir nur noch kleine Bugs, die wir verbessern mussten und ein paar Intellijprobleme.
 Der einzige Grund weshalb wir mit dem Projekt rechtzeitig, nein überhaupt fertig wurden, war die geniale Zusammenarbeit von Marco und Laurin.
