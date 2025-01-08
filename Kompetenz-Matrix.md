@@ -1,1 +1,3 @@
-# Kompetenz Matrizen
+# Kompetenz Matrix
+
+![matrix](https://github.com/bambuk-Java/323m-cars-cool/blob/main/Matrix.png)
