@@ -4,8 +4,8 @@ Dieses Projekt befässt sich damit eine Webseite mit Front- und Backend aufzuset
 
 
 ## Inhaltsverzeichnis
-- [Implementierte Funktionen](https://github.com/bambuk-Java/323m-cars-cool/wiki/Implementierte-Funktionen)
-- [Kompetenz Matrizen](https://github.com/bambuk-Java/323m-cars-cool/wiki/Kompetenz-Matrizen)
+- [Code-Erläuterung-(detailreiche-erklärung)](https://github.com/bambuk-Java/323m-cars-cool/wiki/Code-Erl%C3%A4uterung-(detailreiche-erkl%C3%A4rung))
+- [Kompetenz Matrix](https://github.com/bambuk-Java/323m-cars-cool/wiki/Kompetenz-Matrix)
 - [Reflexion](https://github.com/bambuk-Java/323m-cars-cool/wiki/Reflexion)
 - [Note](https://github.com/bambuk-Java/323m-cars-cool/wiki/Note)
 
